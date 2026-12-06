@@ -646,7 +646,7 @@ export default function Product() {
                 <ShieldCheck size={15} /> GST Billing
               </span>
               <span>
-                <ShieldCheck size={15} /> Panvel Dispatch
+                <ShieldCheck size={15} />Dispatch
               </span>
             </div>
           </div>
