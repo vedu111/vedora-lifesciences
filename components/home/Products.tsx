@@ -816,7 +816,10 @@ export default function Product() {
                   <button
                     type="button"
                     className="btn btn-outline-teal"
-                    onClick={() => toggleQuote(selectedProduct.id)}
+                    onClick={() => {
+                      toggleQuote(selectedProduct.id);
+                      setSelectedProduct(null);
+                    }}
                   >
                     {quoteIds.includes(selectedProduct.id) ? (
                       <>

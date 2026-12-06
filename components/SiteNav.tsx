@@ -424,7 +424,7 @@ export function SiteNav() {
             height: 100dvh;
             overflow-y: auto;
             margin: 0;
-            padding: 24px 22px;
+            padding: 16px 18px;
             border: 0;
             border-radius: 24px 0 0 24px;
             background: #ffffff;
@@ -446,9 +446,9 @@ export function SiteNav() {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 12px;
-            padding-bottom: 14px;
-            margin-bottom: 12px;
+            gap: 10px;
+            padding-bottom: 10px;
+            margin-bottom: 8px;
             border-bottom: 1px solid #e8eff7;
           }
 
@@ -519,7 +519,7 @@ export function SiteNav() {
           /* Links */
           .site-nav :global(.navbar-nav) {
             align-items: stretch !important;
-            gap: 7px !important;
+            gap: 4px !important;
             width: 100%;
           }
 
@@ -531,15 +531,15 @@ export function SiteNav() {
             position: relative;
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 11px;
             width: 100%;
             box-sizing: border-box;
-            padding: 10px 12px;
-            border-radius: 14px;
+            padding: 8px 10px;
+            border-radius: 12px;
             color: #183653;
-            font-size: 15px;
+            font-size: 14.5px;
             font-weight: 700;
-            line-height: 1.4;
+            line-height: 1.35;
             text-decoration: none;
             transition:
               background 0.2s ease,
@@ -555,9 +555,9 @@ export function SiteNav() {
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 36px;
-            height: 36px;
-            border-radius: 11px;
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
             background: #f2f7fd;
             color: #0868c9;
             flex-shrink: 0;
@@ -587,18 +587,18 @@ export function SiteNav() {
           .drawer-info {
             display: flex;
             flex-direction: column;
-            gap: 9px;
+            gap: 6px;
             margin-top: auto;
-            padding: 14px 15px;
+            padding: 11px 13px;
             border: 1px solid #dfeaf7;
-            border-radius: 16px;
+            border-radius: 14px;
             background: linear-gradient(180deg, #f6faff 0%, #eef6ff 100%);
           }
 
           .drawer-info-heading {
-            margin-bottom: 2px;
+            margin-bottom: 1px;
             color: #0b2447;
-            font-size: 13px;
+            font-size: 12.5px;
             font-weight: 800;
             letter-spacing: 0.3px;
           }
@@ -606,9 +606,9 @@ export function SiteNav() {
           .drawer-info-item {
             display: flex;
             align-items: center;
-            gap: 9px;
+            gap: 8px;
             color: #4f6682;
-            font-size: 12.5px;
+            font-size: 12px;
             font-weight: 600;
           }
 
@@ -616,20 +616,20 @@ export function SiteNav() {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            margin-top: 4px;
-            padding: 9px 12px;
-            border-radius: 10px;
+            margin-top: 2px;
+            padding: 7px 10px;
+            border-radius: 9px;
             background: #ffffff;
             border: 1px solid #d5e4f2;
             color: #0868c9;
-            font-size: 13px;
+            font-size: 12.5px;
             font-weight: 800;
             text-decoration: none;
           }
 
           .drawer-call-link :global(svg) {
-            width: 15px;
-            height: 15px;
+            width: 14px;
+            height: 14px;
             flex-shrink: 0;
           }
 
@@ -648,8 +648,8 @@ export function SiteNav() {
             align-items: stretch !important;
             width: 100%;
             gap: 0 !important;
-            margin: 16px 0 0 !important;
-            padding-top: 16px;
+            margin: 10px 0 0 !important;
+            padding-top: 10px;
             padding-bottom: env(safe-area-inset-bottom);
             border-top: 1px solid #e8eff7;
           }
@@ -657,15 +657,15 @@ export function SiteNav() {
           .nav-contact-btn {
             display: flex;
             width: 100%;
-            min-height: 52px;
+            min-height: 44px;
             box-sizing: border-box;
             align-items: center;
             justify-content: center;
-            gap: 10px;
-            padding: 14px 16px;
-            border-radius: 14px;
+            gap: 9px;
+            padding: 10px 14px;
+            border-radius: 12px;
             white-space: nowrap;
-            font-size: 16px;
+            font-size: 15px;
             font-weight: 700;
           }
 
