@@ -82,8 +82,8 @@ export default function HomePage() {
       />
       <main id="main">
         <Hero />
-        <AboutUs />
         <Product />
+        <AboutUs />
         <Location />
       </main>
     </>

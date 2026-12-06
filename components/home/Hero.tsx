@@ -32,7 +32,7 @@ export function Hero() {
               <div className="vedora-hero-actions">
   <a
     className="vedora-hero-btn vedora-hero-btn-primary"
-    href="#products"
+    href="#product-catalog"
   >
     Our Products
     <span aria-hidden="true">→</span>

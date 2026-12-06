@@ -1191,9 +1191,18 @@ textarea.form-control { min-height: 140px; }
   .vedora-hero-visual {
     margin-top: 0;
     margin-bottom: 0;
-    margin-right: -28px;
+    margin-left: calc(-1 * clamp(20px, 5vw, 64px));
+    margin-right: calc(-1 * clamp(20px, 5vw, 64px));
     max-width: none;
-    min-height: 280px;
+    min-height: 240px;
+  }
+
+  .vedora-hero-visual::before {
+    display: none;
+  }
+
+  .vedora-hero .vedora-hero-image {
+    object-position: 82% bottom;
   }
 
   .vedora-hero-visual::before {
@@ -2393,4 +2402,568 @@ textarea.form-control { min-height: 140px; }
   .vd-modal__media { max-width: 200px; padding: 14px; }
   .vd-modal__desc { font-size: 14px; }
   .vd-modal__actions .btn { flex: 1 1 100%; justify-content: center; }
+}
+
+/* ============================================================
+   B2B PRODUCT HUB: BRANDS, SEARCH, QUOTE LIST & MOBILE CTA
+   ============================================================ */
+
+/* Brand Filter Strip */
+.vd-brands-strip {
+  margin-bottom: 18px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  background: #f5f9fe;
+  border: 1px solid #dfeaf6;
+}
+
+.vd-brands-strip__head {
+  margin-bottom: 10px;
+}
+
+.vd-brands-strip__label {
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--vd-blue);
+}
+
+.vd-brands-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vd-brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid #d5e4f2;
+  background: #ffffff;
+  color: var(--vd-navy);
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.vd-brand-pill:hover {
+  border-color: var(--vd-blue);
+  color: var(--vd-blue);
+}
+
+.vd-brand-pill.is-active {
+  background: var(--vd-navy);
+  border-color: var(--vd-navy);
+  color: #ffffff;
+}
+
+.vd-brand-pill__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #eef6ff;
+  color: var(--vd-blue);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.vd-brand-pill.is-active .vd-brand-pill__count {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+/* Search Toolbar */
+.vd-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.vd-search {
+  position: relative;
+  flex: 1 1 340px;
+  display: flex;
+  align-items: center;
+}
+
+.vd-search__icon {
+  position: absolute;
+  left: 15px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.vd-search__input {
+  width: 100%;
+  height: 46px;
+  padding: 0 42px 0 44px;
+  border-radius: 13px;
+  border: 1.5px solid #d5e4f2;
+  background: #ffffff;
+  color: var(--vd-navy);
+  font-size: 14.5px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vd-search__input::placeholder {
+  color: #7b8fa8;
+}
+
+.vd-search__input:focus {
+  outline: none;
+  border-color: var(--vd-blue);
+  box-shadow: 0 0 0 4px rgba(8, 104, 201, 0.12);
+}
+
+.vd-search__clear {
+  position: absolute;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: #eef6ff;
+  color: var(--vd-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.vd-filter-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: #eef6ff;
+  border: 1px solid #cde2f7;
+  font-size: 13.5px;
+  color: var(--vd-navy);
+}
+
+.vd-filter-reset {
+  border: 0;
+  background: transparent;
+  color: var(--vd-blue);
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Card Quote & WhatsApp Buttons */
+.vd-pcard.is-quoted {
+  border-color: var(--vd-blue);
+  box-shadow: 0 12px 30px -16px rgba(8, 104, 201, 0.35);
+}
+
+.vd-pcard__quote {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  border: 1.5px solid #cde2f7;
+  background: #ffffff;
+  color: var(--vd-navy);
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.vd-pcard__quote:hover {
+  border-color: var(--vd-blue);
+  color: var(--vd-blue);
+}
+
+.vd-pcard__quote.is-added {
+  background: var(--vd-blue);
+  border-color: var(--vd-blue);
+  color: #ffffff;
+}
+
+.vd-pcard__wa--icon {
+  flex: 0 0 40px;
+  padding: 9px 0;
+}
+
+/* Empty Filter State */
+.vd-empty {
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 20px;
+  background: #f6faff;
+  border: 1px dashed #c8dcf2;
+}
+
+.vd-empty p {
+  margin: 0 0 16px;
+  color: var(--vd-text);
+  font-size: 15px;
+}
+
+/* B2B Wholesale CTA Banner */
+.vd-b2b-cta {
+  margin-top: 28px;
+  padding: 30px 34px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #062854 0%, #0868c9 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  box-shadow: 0 20px 44px -22px rgba(4, 30, 66, 0.55);
+}
+
+.vd-b2b-cta__eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-family: var(--font-head);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #6ee7b7;
+  text-transform: uppercase;
+}
+
+.vd-b2b-cta__title {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: clamp(22px, 2.3vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.vd-b2b-cta__trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font-size: 13.5px;
+  color: #dbeafe;
+}
+
+.vd-b2b-cta__trust span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.vd-b2b-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Floating B2B Quote Bar */
+.vd-quote-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 1025;
+  width: min(820px, calc(100% - 28px));
+  padding: 12px 18px;
+  border-radius: 18px;
+  background: #071f40;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 22px 50px -12px rgba(4, 20, 48, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.vd-quote-bar__info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.vd-quote-bar__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  border-radius: 50%;
+  background: #22c55e;
+  color: #ffffff;
+  font-family: var(--font-head);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.vd-quote-bar__info strong {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.25;
+}
+
+.vd-quote-bar__info small {
+  display: block;
+  font-size: 12px;
+  color: #a8c6e4;
+}
+
+.vd-quote-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.vd-quote-bar__review,
+.vd-quote-bar__send {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 15px;
+  border-radius: 11px;
+  font-family: var(--font-head);
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.vd-quote-bar__review {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.vd-quote-bar__send {
+  border: 0;
+  background: #22c55e;
+  color: #ffffff;
+}
+.vd-quote-bar__send:hover {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+/* Quote Review Modal */
+.vd-quote-modal {
+  width: min(640px, 100%);
+}
+
+.vd-quote-modal__head {
+  margin-bottom: 18px;
+}
+
+.vd-quote-modal__sub {
+  margin: 6px 0 0;
+  color: var(--vd-text);
+  font-size: 14.5px;
+}
+
+.vd-quote-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 280px;
+  overflow-y: auto;
+  margin-bottom: 18px;
+}
+
+.vd-quote-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #f6faff;
+  border: 1px solid #dce8f7;
+}
+
+.vd-quote-item__img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.vd-quote-item__meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.vd-quote-item__meta strong {
+  display: block;
+  color: var(--vd-navy);
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vd-quote-item__meta span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.vd-quote-item__remove {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid #dce8f7;
+  background: #ffffff;
+  color: #c2410c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.vd-quote-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.vd-quote-inputs label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--vd-navy);
+}
+
+.vd-quote-inputs input {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1.5px solid #d5e4f2;
+  font-size: 14px;
+  color: var(--vd-navy);
+}
+
+/* Mobile Sticky Quick-Contact Bar */
+.vd-mobile-bar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 72px;
+  }
+
+  .vd-brands-strip {
+    padding: 12px;
+  }
+
+  .vd-brands-list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .vd-brands-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .vd-b2b-cta {
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+  .vd-b2b-cta__actions {
+    width: 100%;
+  }
+  .vd-b2b-cta__actions .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .vd-quote-bar {
+    bottom: 10px;
+    padding: 10px 12px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .vd-quote-bar__actions {
+    width: 100%;
+  }
+  .vd-quote-bar__review,
+  .vd-quote-bar__send {
+    flex: 1;
+    justify-content: center;
+    font-size: 13px;
+    padding: 9px 10px;
+  }
+
+  .vd-quote-inputs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vd-mobile-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1020;
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    gap: 8px;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid #d5e4f2;
+    box-shadow: 0 -8px 24px rgba(4, 30, 66, 0.08);
+  }
+
+  .vd-mobile-bar__call,
+  .vd-mobile-bar__wa {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    height: 44px;
+    border-radius: 12px;
+    font-family: var(--font-head);
+    font-size: 13.5px;
+    font-weight: 800;
+  }
+
+  .vd-mobile-bar__call {
+    background: #eef6ff;
+    border: 1.5px solid #cde2f7;
+    color: var(--vd-blue);
+  }
+
+  .vd-mobile-bar__wa {
+    background: #22c55e;
+    color: #ffffff;
+  }
 }

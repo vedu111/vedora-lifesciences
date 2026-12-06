@@ -10,18 +10,17 @@ import {
 import { useHomeHref } from "./use-home-href";
 
 const productLinks = [
-  "Vitamins",
-  "Minerals",
-  "Multivitamins",
-  "Omega-3",
-  "Bone & joint health",
-  "General wellness",
+  "Minerals & Wellness",
+  "Heart & Omega",
+  "Skin & Collagen",
+  "Protein & Fitness",
+  "Protein Rich Snacks",
 ];
 
 const companyLinks = [
   { id: "home", label: "Home" },
-  { id: "about", label: "About Us" },
   { id: "products", label: "Products" },
+  { id: "about", label: "About Us" },
   // { id: "faq", label: "FAQ" },
   { id: "location", label: "Contact" },
 ];

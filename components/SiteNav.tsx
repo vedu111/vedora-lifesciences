@@ -8,8 +8,8 @@ import { useHomeHref } from "./use-home-href";
 
 const hashLinks = [
   { id: "home", label: "Home" },
-  { id: "about", label: "About Us" },
   { id: "products", label: "Products" },
+  { id: "about", label: "About Us" },
   { id: "location", label: "Contact" },
 ];
 
@@ -310,26 +310,26 @@ export function SiteNav() {
             ))}
           </ul>
 
-          {/* Brand Value Panel */}
+          {/* Brand Value & Quick Call Panel */}
           <div className="drawer-info d-lg-none">
             <div className="drawer-info-heading">
-              Your Healthcare Distribution Partner
+              B2B Wholesale Desk
             </div>
 
             <div className="drawer-info-item">
               <span className="info-dot" />
-              <span>Quality-focused sourcing</span>
+              <span>Authorised Nutraceutical &amp; Wellness Range</span>
             </div>
 
             <div className="drawer-info-item">
               <span className="info-dot" />
-              <span>Reliable product supply</span>
+              <span>GST Billing &amp; Reliable Supply</span>
             </div>
 
-            <div className="drawer-info-item">
-              <span className="info-dot" />
-              <span>Professional B2B support</span>
-            </div>
+            <a href="tel:+918928945887" className="drawer-call-link">
+              <IconPhone />
+              <span>Call +91 89289 45887</span>
+            </a>
           </div>
 
           {/* WhatsApp CTA */}
@@ -447,8 +447,8 @@ export function SiteNav() {
             align-items: center;
             justify-content: space-between;
             gap: 12px;
-            padding-bottom: 20px;
-            margin-bottom: 16px;
+            padding-bottom: 14px;
+            margin-bottom: 12px;
             border-bottom: 1px solid #e8eff7;
           }
 
@@ -531,14 +531,14 @@ export function SiteNav() {
             position: relative;
             display: flex;
             align-items: center;
-            gap: 13px;
+            gap: 12px;
             width: 100%;
             box-sizing: border-box;
-            padding: 14px 13px;
+            padding: 10px 12px;
             border-radius: 14px;
             color: #183653;
             font-size: 15px;
-            font-weight: 600;
+            font-weight: 700;
             line-height: 1.4;
             text-decoration: none;
             transition:
@@ -548,61 +548,89 @@ export function SiteNav() {
 
           .site-nav :global(.nav-link.active) {
             background: #eef6ff;
-            color: #0068c9;
+            color: #0868c9;
           }
 
           .site-nav :global(.nav-link-icon) {
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 22px;
-            height: 22px;
+            width: 36px;
+            height: 36px;
+            border-radius: 11px;
+            background: #f2f7fd;
+            color: #0868c9;
             flex-shrink: 0;
-            opacity: 0.85;
+            transition: background 0.2s ease, color 0.2s ease;
           }
 
           .site-nav :global(.nav-link.active .nav-link-icon) {
-            opacity: 1;
+            background: #0868c9;
+            color: #ffffff;
+          }
+
+          .nav-link-badge {
+            margin-left: auto;
+            padding: 3px 9px;
+            border-radius: 999px;
+            background: #e6f7ef;
+            color: #15803d;
+            font-size: 11px;
+            font-weight: 800;
           }
 
           .site-nav :global(.nav-active-indicator) {
-            width: 4px;
-            height: 22px;
-            margin-left: auto;
-            border-radius: 10px;
-            background: transparent;
-          }
-
-          .site-nav :global(.nav-link.active .nav-active-indicator) {
-            background: #0872ce;
+            display: none;
           }
 
           /* Brand value panel */
           .drawer-info {
             display: flex;
             flex-direction: column;
-            gap: 12px;
-            margin-top: 26px;
-            padding: 18px 16px;
-            border: 1px solid #e5effa;
+            gap: 9px;
+            margin-top: auto;
+            padding: 14px 15px;
+            border: 1px solid #dfeaf7;
             border-radius: 16px;
-            background: #f7fbff;
+            background: linear-gradient(180deg, #f6faff 0%, #eef6ff 100%);
           }
 
           .drawer-info-heading {
             margin-bottom: 2px;
-            color: #173653;
+            color: #0b2447;
             font-size: 13px;
-            font-weight: 700;
+            font-weight: 800;
+            letter-spacing: 0.3px;
           }
 
           .drawer-info-item {
             display: flex;
             align-items: center;
-            gap: 10px;
-            color: #657d98;
+            gap: 9px;
+            color: #4f6682;
+            font-size: 12.5px;
+            font-weight: 600;
+          }
+
+          .drawer-call-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 4px;
+            padding: 9px 12px;
+            border-radius: 10px;
+            background: #ffffff;
+            border: 1px solid #d5e4f2;
+            color: #0868c9;
             font-size: 13px;
-            font-weight: 500;
+            font-weight: 800;
+            text-decoration: none;
+          }
+
+          .drawer-call-link :global(svg) {
+            width: 15px;
+            height: 15px;
+            flex-shrink: 0;
           }
 
           .info-dot {
@@ -620,8 +648,9 @@ export function SiteNav() {
             align-items: stretch !important;
             width: 100%;
             gap: 0 !important;
-            margin: auto 0 0 !important;
-            padding-top: 20px;
+            margin: 16px 0 0 !important;
+            padding-top: 16px;
+            padding-bottom: env(safe-area-inset-bottom);
             border-top: 1px solid #e8eff7;
           }
 
