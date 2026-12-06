@@ -3,13 +3,12 @@
 import React from "react";
 import {
   Building2,
+  Dumbbell,
   ShieldCheck,
-  Truck,
+  Stethoscope,
+  Store,
   TrendingUp,
-  Target,
-  Eye,
-  Heart,
-  Handshake,
+  Truck,
 } from "lucide-react";
 
 const companyHighlights = [
@@ -39,30 +38,30 @@ const companyHighlights = [
   },
 ];
 
-const companyPrinciples = [
+const partnerSegments = [
   {
-    icon: Target,
-    title: "Our Mission",
+    icon: Building2,
+    title: "Retail Pharmacies & Chemists",
     description:
-      "To connect quality healthcare products with those who need them through trusted partnerships and dependable distribution.",
+      "Fast-moving multivitamins, minerals, omega-3, and bone-health essentials with consistent replenishment.",
   },
   {
-    icon: Eye,
-    title: "Our Vision",
+    icon: Store,
+    title: "Wellness & Health Stores",
     description:
-      "To build a trusted B2B healthcare distribution network known for reliability, quality, and professional service.",
+      "Clean-label plant proteins, marine collagen, hydration sachets, and protein-rich snacks.",
   },
   {
-    icon: Heart,
-    title: "Our Values",
+    icon: Stethoscope,
+    title: "Clinics & Hospitals",
     description:
-      "Integrity, quality, transparency, and lasting partnerships guide the way we do business.",
+      "Authentic nutraceuticals sourced from authorised channels with batch documentation and GST billing.",
   },
   {
-    icon: Handshake,
-    title: "Our Commitment",
+    icon: Dumbbell,
+    title: "Gyms & Institutions",
     description:
-      "To support healthcare businesses with reliable sourcing, efficient supply, and responsive customer service.",
+      "Bulk procurement of sports nutrition, creatine, electrolytes, and high-protein snack lines.",
   },
 ];
 
@@ -121,9 +120,9 @@ export default function AboutUs() {
       <div className="va-principles">
         <div className="va-container">
           <div className="va-principles-grid">
-            {companyPrinciples.map((item) => (
+            {partnerSegments.map((item) => (
               <article className="va-principle" key={item.title}>
-                <div className="va-principle-icon"><item.icon size={24} strokeWidth={1.75} /></div>
+                <div className="va-principle-icon"><item.icon size={22} strokeWidth={1.85} /></div>
                 <div>
                   <h3 className="va-principle-title">{item.title}</h3>
                   <p className="va-principle-description">

@@ -2967,3 +2967,1040 @@ textarea.form-control { min-height: 140px; }
     color: #ffffff;
   }
 }
+
+/* ============================================================
+   B2B PARTNERS, PROCESS & ENQUIRY FORM SECTIONS
+   ============================================================ */
+
+.vd-b2b-section {
+  padding: 20px 0 64px;
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9fe 100%);
+}
+
+.vd-b2b-inner {
+  margin: 0 clamp(20px, 5vw, 64px);
+}
+
+/* Institutional Trust Bar */
+.vd-trust-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  padding: 18px 22px;
+  margin-bottom: 48px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #dce8f7;
+  box-shadow: 0 10px 30px -20px rgba(4, 30, 66, 0.2);
+}
+
+.vd-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--vd-navy);
+}
+
+.vd-trust-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  border-radius: 11px;
+  background: #eaf3fc;
+  color: var(--vd-blue);
+}
+
+/* Who We Serve */
+.vd-section-head {
+  margin-bottom: 26px;
+}
+
+.vd-b2b-heading {
+  margin: 0;
+  color: var(--vd-navy);
+  font-size: clamp(26px, 2.8vw, 40px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+}
+
+.vd-b2b-heading span {
+  color: var(--vd-blue);
+}
+
+.vd-b2b-heading--sm {
+  font-size: clamp(23px, 2.3vw, 32px);
+}
+
+.vd-partners-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 48px;
+}
+
+.vd-partner-card {
+  padding: 24px 22px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #dce8f7;
+  box-shadow: 0 10px 26px -20px rgba(4, 30, 66, 0.25);
+  transition: transform 0.2s ease, border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.vd-partner-card:hover {
+  transform: translateY(-3px);
+  border-color: #9ec8f0;
+  box-shadow: 0 18px 34px -20px rgba(8, 104, 201, 0.28);
+}
+
+.vd-partner-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #e8f4fc 0%, #e4f8f0 100%);
+  color: var(--vd-blue);
+}
+
+.vd-partner-title {
+  margin: 0 0 8px;
+  color: var(--vd-navy);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.vd-partner-desc {
+  margin: 0;
+  color: var(--vd-text);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* 3-Step B2B Procurement Flow */
+.vd-process-box {
+  padding: 34px;
+  border-radius: 24px;
+  background: #ffffff;
+  border: 1px solid #dce8f7;
+  box-shadow: 0 14px 36px -22px rgba(4, 30, 66, 0.2);
+}
+
+.vd-process-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.vd-process-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.vd-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.vd-process-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #f6faff;
+  border: 1px solid #e1ecf8;
+}
+
+.vd-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border-radius: 12px;
+  background: var(--vd-blue);
+  color: #ffffff;
+  font-family: var(--font-head);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.vd-step-title {
+  margin: 0 0 6px;
+  color: var(--vd-navy);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.vd-step-desc {
+  margin: 0;
+  color: var(--vd-text);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+/* Contact & B2B Enquiry Section */
+.vd-contact-head {
+  margin-bottom: 28px;
+}
+
+.vd-contact-sub {
+  margin: 10px 0 0;
+  max-width: 60ch;
+  color: var(--body);
+  font-size: 15.5px;
+}
+
+.vd-contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.vd-enquiry-card {
+  padding: 32px;
+  border-radius: 22px;
+  background: #ffffff;
+  border: 1px solid #d5e4f2;
+  box-shadow: 0 14px 36px -22px rgba(4, 30, 66, 0.22);
+}
+
+.vd-enquiry-title {
+  margin: 0 0 6px;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.vd-enquiry-desc {
+  margin: 0 0 22px;
+  color: var(--body);
+  font-size: 14.5px;
+}
+
+.vd-enquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.vd-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.vd-form-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.vd-form-field input,
+.vd-form-field select,
+.vd-form-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 11px;
+  border: 1.5px solid #d5e4f2;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 14.5px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.vd-form-field input:focus,
+.vd-form-field select:focus,
+.vd-form-field textarea:focus {
+  outline: none;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 4px rgba(0, 102, 204, 0.12);
+}
+
+.vd-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.vd-contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+@media (max-width: 1099px) {
+  .vd-trust-bar,
+  .vd-partners-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .vd-process-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vd-contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .vd-b2b-section {
+    padding: 10px 0 44px;
+  }
+  .vd-b2b-inner {
+    margin: 0 16px;
+  }
+  .vd-trust-bar,
+  .vd-partners-grid,
+  .vd-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vd-process-box,
+  .vd-enquiry-card {
+    padding: 20px 18px;
+    border-radius: 18px;
+  }
+  .vd-form-actions .btn,
+  .vd-process-actions .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}
+
+/* ============================================================
+   JAPANESE B2B HIGH-DENSITY LAYOUT & COMPACT RHYTHM
+   ============================================================ */
+
+/* Full-width occupied horizontal margins */
+.site-nav nav.container,
+.vedora-hero-container,
+#location .container,
+.site-footer .container {
+  padding-left: clamp(16px, 3vw, 40px) !important;
+  padding-right: clamp(16px, 3vw, 40px) !important;
+}
+
+.va-container {
+  width: calc(100% - 2 * clamp(16px, 3vw, 40px));
+}
+
+.vedora-hero-visual {
+  margin-right: calc(-1 * clamp(16px, 3vw, 40px));
+}
+
+/* Compact Hero vertical rhythm */
+.vedora-hero {
+  padding: 28px 0 34px;
+}
+
+.vedora-hero-visual {
+  margin-top: -28px;
+  margin-bottom: -34px;
+}
+
+.vedora-hero-pill {
+  margin-bottom: 16px;
+}
+
+.vedora-hero-title {
+  margin-bottom: 14px;
+  font-size: clamp(38px, 3.8vw, 62px);
+}
+
+.vedora-hero-description {
+  margin-bottom: 20px;
+}
+
+.vedora-hero-actions {
+  margin-bottom: 22px;
+}
+
+/* Compact Products Banner */
+.vd-products__banner {
+  min-height: 220px;
+  margin: 20px clamp(16px, 3vw, 40px) 16px;
+  border-radius: 20px;
+}
+
+.vd-products__copy {
+  flex: 0 0 38%;
+  padding: 24px 32px;
+}
+
+.vd-products__eyebrow {
+  margin-bottom: 10px;
+}
+
+.vd-products__heading {
+  margin-bottom: 10px;
+  font-size: clamp(24px, 2.5vw, 36px);
+}
+
+.vd-products__description {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Unified Japanese-Style Catalog Control Panel */
+.vd-catalog {
+  margin: 0 clamp(16px, 3vw, 40px) 32px;
+}
+
+.vd-catalog-panel {
+  margin-bottom: 16px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #d5e4f2;
+  box-shadow: 0 8px 24px -18px rgba(4, 30, 66, 0.22);
+  overflow: hidden;
+}
+
+.vd-panel-row {
+  padding: 10px 14px;
+}
+
+.vd-panel-row + .vd-panel-row {
+  border-top: 1px solid #e6eff9;
+}
+
+.vd-panel-row--top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: #f8fbff;
+}
+
+.vd-panel-row--top .vd-search {
+  flex: 1 1 260px;
+  max-width: 380px;
+}
+
+.vd-panel-row--top .vd-search__input {
+  height: 38px;
+  font-size: 13.5px;
+  border-radius: 10px;
+}
+
+.vd-panel-row--top .vd-brands-list {
+  flex: 1 1 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.vd-panel-row--top .vd-brand-pill {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.vd-panel-row--top .vd-brand-pill__count {
+  min-width: 18px;
+  height: 18px;
+  font-size: 10.5px;
+}
+
+.vd-panel-row--cats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vd-panel-row--cats .vd-cats {
+  padding: 2px 0;
+  gap: 7px;
+  flex: 1 1 auto;
+}
+
+.vd-panel-row--cats .vd-cat-tab {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.vd-panel-row--cats .vd-cat-tab__count {
+  min-width: 20px;
+  height: 19px;
+  font-size: 11px;
+}
+
+.vd-panel-row--cats .vd-slider__btn {
+  width: 34px;
+  height: 34px;
+}
+
+.vd-panel-row--status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 14px;
+  background: #eef6ff;
+  font-size: 13px;
+  color: var(--vd-navy);
+}
+
+/* Dense 5-Up Product Cards */
+.vd-slider__track {
+  gap: 14px;
+  padding: 4px 2px 12px;
+}
+
+.vd-pcard {
+  flex: 0 0 calc((100% - 56px) / 5);
+  border-radius: 16px;
+}
+
+.vd-pcard__media {
+  height: 165px;
+  padding: 30px 12px 10px;
+}
+
+.vd-pcard__brand {
+  top: 9px;
+  left: 9px;
+  padding: 3px 8px;
+  font-size: 10.5px;
+}
+
+.vd-pcard__body {
+  padding: 12px 14px 8px;
+}
+
+.vd-pcard__title {
+  font-size: 14.5px;
+  margin-bottom: 4px;
+}
+
+.vd-pcard__subtitle {
+  font-size: 11.5px;
+  margin-bottom: 6px;
+}
+
+.vd-pcard__desc {
+  font-size: 12.5px;
+  line-height: 1.45;
+  -webkit-line-clamp: 2;
+}
+
+.vd-pcard__footer {
+  padding: 10px 12px 12px;
+  gap: 6px;
+}
+
+.vd-pcard__cta,
+.vd-pcard__quote {
+  padding: 7px 8px;
+  font-size: 12px;
+  border-radius: 8px;
+}
+
+.vd-pcard__wa--icon {
+  flex: 0 0 34px;
+  padding: 7px 0;
+  border-radius: 8px;
+}
+
+/* Slim 1-Row B2B CTA Bar */
+.vd-b2b-cta {
+  margin-top: 16px;
+  padding: 16px 24px;
+  border-radius: 16px;
+  gap: 16px;
+}
+
+.vd-b2b-cta__copy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.vd-b2b-cta__title {
+  margin: 0;
+  font-size: 19px;
+}
+
+.vd-b2b-cta__actions .btn {
+  padding: 10px 18px;
+  font-size: 13.5px;
+  border-radius: 10px;
+}
+
+/* Compact AboutUs & Location */
+.vedora-about {
+  padding: 36px 0 0;
+}
+
+.va-main {
+  gap: 28px;
+}
+
+.va-image-frame {
+  aspect-ratio: 1.32 / 1;
+}
+
+.va-principles {
+  margin-top: 24px;
+  padding: 18px 0;
+}
+
+#location {
+  padding: 36px 0 44px;
+}
+
+.vd-contact-head {
+  margin-bottom: 18px;
+}
+
+.vd-enquiry-card {
+  padding: 22px 24px;
+}
+
+.vd-enquiry-desc {
+  margin-bottom: 14px;
+}
+
+.loc-card {
+  padding: 22px 24px;
+}
+
+/* Responsive Dense Card Breakpoints */
+@media (max-width: 1359px) {
+  .vd-pcard {
+    flex: 0 0 calc((100% - 42px) / 4);
+  }
+}
+
+@media (max-width: 1023px) {
+  .vd-pcard {
+    flex: 0 0 calc((100% - 28px) / 3);
+  }
+  .vd-panel-row--cats {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .vd-panel-row--cats .vd-slider__controls {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 719px) {
+  .vd-pcard {
+    flex: 0 0 calc((100% - 14px) / 2);
+  }
+}
+
+@media (max-width: 640px) {
+  .vd-products__banner {
+    margin: 14px 16px 12px;
+    min-height: auto;
+  }
+  .vd-products__copy {
+    padding: 20px 18px;
+  }
+  .vd-catalog {
+    margin: 0 16px 24px;
+  }
+  .vd-panel-row {
+    padding: 10px 12px;
+  }
+  .vd-panel-row--top .vd-search {
+    max-width: none;
+  }
+  .vd-panel-row--top .vd-brands-list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .vd-panel-row--top .vd-brands-list::-webkit-scrollbar {
+    display: none;
+  }
+  .vd-b2b-cta {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 519px) {
+  .vd-pcard {
+    flex: 0 0 76%;
+  }
+}
+
+/* ============================================================
+   UNIFIED VISUAL SCALE & BALANCED GRID ALIGNMENT
+   ============================================================ */
+
+/* Consistent horizontal rhythm across all sections */
+.site-nav nav.container,
+.vedora-hero-container,
+#location .container,
+.site-footer .container {
+  padding-left: clamp(16px, 3.5vw, 48px) !important;
+  padding-right: clamp(16px, 3.5vw, 48px) !important;
+}
+
+.va-container {
+  width: calc(100% - 2 * clamp(16px, 3.5vw, 48px));
+}
+
+.vedora-hero-visual {
+  margin-right: calc(-1 * clamp(16px, 3.5vw, 48px));
+}
+
+.vd-products__banner {
+  min-height: 370px;
+  margin: 22px clamp(16px, 3.5vw, 48px) 18px;
+  border-radius: 20px;
+}
+
+.vd-products__copy {
+  flex: 0 0 40%;
+  padding: 36px 40px;
+}
+
+.vd-products__visual {
+  background-size: cover;
+  background-position: center center;
+}
+
+/* Unified section heading scale */
+.vd-products__heading,
+.va-heading,
+.vd-b2b-heading {
+  font-size: clamp(28px, 2.8vw, 40px);
+  line-height: 1.15;
+  letter-spacing: -0.9px;
+}
+
+.vd-catalog {
+  margin: 0 clamp(16px, 3.5vw, 48px) 36px;
+}
+
+/* Balanced 4-up desktop product cards (consistent scale with rest of page) */
+.vd-slider__track {
+  gap: 16px;
+}
+
+.vd-pcard {
+  flex: 0 0 calc((100% - 48px) / 4);
+  border-radius: 18px;
+}
+
+.vd-pcard__media {
+  height: 195px;
+  padding: 34px 14px 12px;
+}
+
+.vd-pcard__body {
+  padding: 14px 16px 10px;
+}
+
+.vd-pcard__title {
+  font-size: 15.5px;
+}
+
+.vd-pcard__subtitle {
+  font-size: 12px;
+}
+
+.vd-pcard__desc {
+  font-size: 13px;
+  -webkit-line-clamp: 2;
+}
+
+.vd-pcard__footer {
+  padding: 12px 14px 14px;
+  gap: 7px;
+}
+
+.vd-pcard__cta,
+.vd-pcard__quote {
+  padding: 8px 10px;
+  font-size: 12.5px;
+}
+
+.vd-pcard__wa--icon {
+  flex: 0 0 38px;
+  padding: 8px 0;
+}
+
+/* Balanced Contact & B2B Enquiry columns */
+.vd-contact-grid {
+  align-items: start;
+}
+
+.vd-enquiry-card {
+  height: auto;
+  border-radius: 18px;
+}
+
+.vd-enquiry-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.vd-form-actions {
+  margin-top: 8px;
+  padding-top: 0;
+}
+
+.vd-contact-right {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 16px;
+}
+
+.vd-contact-right .loc-card {
+  border-radius: 18px;
+}
+
+.vd-contact-right .map-embed {
+  flex: 1;
+  display: flex;
+  border-radius: 18px;
+}
+
+.vd-contact-right .map-embed iframe {
+  height: 100%;
+  min-height: 185px;
+}
+
+/* Consistent responsive breakpoints */
+@media (max-width: 1199px) {
+  .vd-pcard {
+    flex: 0 0 calc((100% - 32px) / 3);
+  }
+}
+
+@media (max-width: 899px) {
+  .vd-pcard {
+    flex: 0 0 calc((100% - 16px) / 2);
+  }
+  .vd-products__visual {
+    background-size: cover;
+    min-height: 200px;
+  }
+}
+
+@media (max-width: 599px) {
+  .vd-pcard {
+    flex: 0 0 78%;
+  }
+}
+
+/* ============================================================
+   PRODUCTS SECTION SCALE ALIGNMENT
+   ============================================================ */
+
+.vd-products__banner {
+  min-height: 440px;
+  margin: 24px clamp(16px, 3.5vw, 48px) 22px;
+  border-radius: 24px;
+}
+
+.vd-products__copy {
+  flex: 0 0 42%;
+  padding: 48px 44px;
+}
+
+.vd-products__eyebrow {
+  margin-bottom: 14px;
+  font-size: 12.5px;
+}
+
+.vd-products__heading {
+  margin-bottom: 14px;
+  font-size: clamp(34px, 3.2vw, 48px);
+}
+
+.vd-products__description {
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.vd-catalog {
+  margin: 0 clamp(16px, 3.5vw, 48px) 44px;
+}
+
+.vd-catalog-panel {
+  margin-bottom: 22px;
+  border-radius: 20px;
+}
+
+.vd-panel-row {
+  padding: 14px 18px;
+}
+
+.vd-panel-row--top .vd-search {
+  flex: 1 1 300px;
+  max-width: 440px;
+}
+
+.vd-panel-row--top .vd-search__input {
+  height: 44px;
+  font-size: 14.5px;
+  border-radius: 12px;
+}
+
+.vd-panel-row--top .vd-brand-pill {
+  padding: 7px 13px;
+  font-size: 13px;
+}
+
+.vd-panel-row--top .vd-brand-pill__count {
+  min-width: 20px;
+  height: 20px;
+  font-size: 11px;
+}
+
+.vd-panel-row--cats .vd-cat-tab {
+  padding: 10px 18px;
+  font-size: 14px;
+}
+
+.vd-panel-row--cats .vd-cat-tab__count {
+  min-width: 22px;
+  height: 22px;
+  font-size: 11.5px;
+}
+
+.vd-panel-row--cats .vd-slider__btn {
+  width: 40px;
+  height: 40px;
+}
+
+.vd-slider__track {
+  gap: 18px;
+  padding: 6px 2px 16px;
+}
+
+.vd-pcard {
+  flex: 0 0 calc((100% - 54px) / 4);
+  border-radius: 20px;
+}
+
+.vd-pcard__media {
+  height: 220px;
+  padding: 38px 16px 14px;
+}
+
+.vd-pcard__brand {
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+.vd-pcard__body {
+  padding: 16px 18px 10px;
+}
+
+.vd-pcard__title {
+  font-size: 16.5px;
+  margin-bottom: 6px;
+}
+
+.vd-pcard__subtitle {
+  font-size: 12.5px;
+  margin-bottom: 8px;
+}
+
+.vd-pcard__desc {
+  font-size: 13.5px;
+  line-height: 1.55;
+  -webkit-line-clamp: 3;
+}
+
+.vd-pcard__footer {
+  padding: 12px 16px 16px;
+  gap: 8px;
+}
+
+.vd-pcard__cta,
+.vd-pcard__quote {
+  padding: 9px 12px;
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+.vd-pcard__wa--icon {
+  flex: 0 0 40px;
+  padding: 9px 0;
+  border-radius: 10px;
+}
+
+.vd-b2b-cta {
+  margin-top: 22px;
+  padding: 24px 32px;
+  border-radius: 20px;
+}
+
+.vd-b2b-cta__title {
+  font-size: 22px;
+}
+
+.vd-b2b-cta__trust {
+  font-size: 14px;
+}
+
+.vd-b2b-cta__actions .btn {
+  padding: 12px 22px;
+  font-size: 14.5px;
+  border-radius: 12px;
+}
+
+@media (max-width: 1199px) {
+  .vd-pcard {
+    flex: 0 0 calc((100% - 36px) / 3);
+  }
+}
+
+@media (max-width: 899px) {
+  .vd-pcard {
+    flex: 0 0 calc((100% - 18px) / 2);
+  }
+  .vd-products__banner {
+    min-height: 340px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vd-products__banner {
+    margin: 16px 16px 14px;
+    min-height: auto;
+  }
+  .vd-products__copy {
+    padding: 26px 20px;
+  }
+  .vd-catalog {
+    margin: 0 16px 32px;
+  }
+  .vd-pcard {
+    flex: 0 0 78%;
+  }
+}

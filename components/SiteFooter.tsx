@@ -3,6 +3,7 @@
 import { Brand } from "./Brand";
 import {
   IconLinkedIn,
+  IconMail,
   IconPhone,
   IconPin,
   IconYouTube,
@@ -35,11 +36,13 @@ export function SiteFooter() {
         .vd-footer {
           background: #071f40;
           color: #a8c6e4;
-          padding: 64px 0 0;
+          padding: 36px 0 0;
         }
 
         .vd-footer :global(.container) {
-          max-width: 1360px;
+          max-width: 100%;
+          padding-left: clamp(20px, 5vw, 64px);
+          padding-right: clamp(20px, 5vw, 64px);
         }
 
         /* Original logo with a soft light glow */
@@ -85,7 +88,7 @@ export function SiteFooter() {
         .vd-footer :global(.footer-col ul) {
           display: flex;
           flex-direction: column;
-          gap: 16px;
+          gap: 10px;
           margin: 0;
           padding: 0;
           list-style: none;
@@ -302,7 +305,7 @@ export function SiteFooter() {
             <ul>
               {productLinks.map((label) => (
                 <li key={label}>
-                  <a href={homeHref("products")}>{label}</a>
+                  <a href="#product-catalog">{label}</a>
                 </li>
               ))}
             </ul>
@@ -336,6 +339,16 @@ export function SiteFooter() {
 
             <div className="footer-contact-line">
               <IconPhone />
+              <a
+                className="vd-footer__contact-link"
+                href="tel:+918928945887"
+              >
+                +91 89289 45887
+              </a>
+            </div>
+
+            <div className="footer-contact-line">
+              <IconMail />
               <a
                 className="vd-footer__contact-link"
                 href="mailto:vedoralifesciencesin@gmail.com"

@@ -364,72 +364,138 @@ export default function Product() {
       </div>
 
       <div className="vd-catalog" id="product-catalog">
-        {/* Authorised Brands Strip */}
-        <div className="vd-brands-strip">
-          <div className="vd-brands-strip__head">
-            <span className="vd-brands-strip__label">
-              Authorised Distribution Portfolio · Leading Nutraceutical Brands
-            </span>
-          </div>
-          <div
-            className="vd-brands-list"
-            role="group"
-            aria-label="Filter by brand"
-          >
-            <button
-              type="button"
-              className={`vd-brand-pill${
-                selectedBrand === "all" ? " is-active" : ""
-              }`}
-              onClick={() => setSelectedBrand("all")}
-            >
-              All Brands{" "}
-              <span className="vd-brand-pill__count">{PRODUCTS.length}</span>
-            </button>
-            {brandStats.map(({ brand, count }) => {
-              const active = selectedBrand === brand;
-              return (
+        {/* Unified Japanese-Style High-Density Catalog Control Panel */}
+        <div className="vd-catalog-panel">
+          {/* Row 1: Search + Brand Filter Pills */}
+          <div className="vd-panel-row vd-panel-row--top">
+            <div className="vd-search">
+              <Search size={16} className="vd-search__icon" aria-hidden="true" />
+              <input
+                type="search"
+                className="vd-search__input"
+                placeholder="Search product, brand, or ingredient..."
+                aria-label="Search products"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+              />
+              {searchQuery && (
                 <button
-                  key={brand}
                   type="button"
-                  className={`vd-brand-pill${active ? " is-active" : ""}`}
-                  onClick={() =>
-                    setSelectedBrand((prev) => (prev === brand ? "all" : brand))
-                  }
+                  className="vd-search__clear"
+                  aria-label="Clear search"
+                  onClick={() => setSearchQuery("")}
                 >
-                  {brand} <span className="vd-brand-pill__count">{count}</span>
+                  <X size={14} />
                 </button>
-              );
-            })}
-          </div>
-        </div>
+              )}
+            </div>
 
-        {/* Live Search + Quick Filter Toolbar */}
-        <div className="vd-toolbar">
-          <div className="vd-search">
-            <Search size={18} className="vd-search__icon" aria-hidden="true" />
-            <input
-              type="search"
-              className="vd-search__input"
-              placeholder="Search by product name, brand, or ingredient (e.g. Omega-3, Magnesium, Collagen, Centrum)..."
-              aria-label="Search products"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-            />
-            {searchQuery && (
+            <div
+              className="vd-brands-list"
+              role="group"
+              aria-label="Filter by brand"
+            >
               <button
                 type="button"
-                className="vd-search__clear"
-                aria-label="Clear search"
-                onClick={() => setSearchQuery("")}
+                className={`vd-brand-pill${
+                  selectedBrand === "all" ? " is-active" : ""
+                }`}
+                onClick={() => setSelectedBrand("all")}
               >
-                <X size={16} />
+                All Brands{" "}
+                <span className="vd-brand-pill__count">{PRODUCTS.length}</span>
               </button>
-            )}
+              {brandStats.map(({ brand, count }) => {
+                const active = selectedBrand === brand;
+                return (
+                  <button
+                    key={brand}
+                    type="button"
+                    className={`vd-brand-pill${active ? " is-active" : ""}`}
+                    onClick={() =>
+                      setSelectedBrand((prev) =>
+                        prev === brand ? "all" : brand
+                      )
+                    }
+                  >
+                    {brand}{" "}
+                    <span className="vd-brand-pill__count">{count}</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
+          {/* Row 2: 5 Category Tabs + Slider Controls */}
+          <div className="vd-panel-row vd-panel-row--cats">
+            <div
+              ref={catsRef}
+              className="vd-cats"
+              role="tablist"
+              aria-label="Product categories"
+            >
+              {PRODUCT_CATEGORIES.map((cat) => {
+                const isActive = !isFiltering && cat.id === activeCategory;
+                return (
+                  <button
+                    key={cat.id}
+                    data-cat={cat.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    className={`vd-cat-tab${isActive ? " is-active" : ""}`}
+                    onClick={() => changeCategory(cat.id)}
+                  >
+                    <span>{cat.label}</span>
+                    <span className="vd-cat-tab__count">
+                      {categoryCounts[cat.id]}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="vd-slider__controls">
+              <span className="vd-catalog__count">
+                {filteredProducts.length} items
+              </span>
+              <div className="vd-slider__btns">
+                {!isFiltering && (
+                  <button
+                    type="button"
+                    className="vd-slider__btn vd-slider__btn--pause"
+                    onClick={() => setUserPaused((p) => !p)}
+                    aria-label={
+                      userPaused ? "Resume auto-slide" : "Pause auto-slide"
+                    }
+                    title={userPaused ? "Resume auto-slide" : "Pause auto-slide"}
+                  >
+                    {userPaused ? <Play size={15} /> : <Pause size={15} />}
+                  </button>
+                )}
+                <button
+                  type="button"
+                  className="vd-slider__btn"
+                  onClick={goPrev}
+                  aria-label="Previous"
+                >
+                  <ChevronLeft size={18} />
+                </button>
+                <button
+                  type="button"
+                  className="vd-slider__btn"
+                  onClick={goNext}
+                  aria-label="Next"
+                >
+                  <ChevronRight size={18} />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          {/* Slim Filter Status Bar when searching or filtering by brand */}
           {isFiltering && (
-            <div className="vd-filter-summary">
+            <div className="vd-panel-row vd-panel-row--status">
               <span>
                 Showing <strong>{filteredProducts.length}</strong>{" "}
                 {filteredProducts.length === 1 ? "product" : "products"}
@@ -445,92 +511,6 @@ export default function Product() {
               </button>
             </div>
           )}
-        </div>
-
-        {/* Category Tabs */}
-        <div className="vd-cats-wrap">
-          <div
-            ref={catsRef}
-            className="vd-cats"
-            role="tablist"
-            aria-label="Product categories"
-          >
-            {PRODUCT_CATEGORIES.map((cat) => {
-              const isActive = !isFiltering && cat.id === activeCategory;
-              return (
-                <button
-                  key={cat.id}
-                  data-cat={cat.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isActive}
-                  className={`vd-cat-tab${isActive ? " is-active" : ""}`}
-                  onClick={() => changeCategory(cat.id)}
-                >
-                  <span>{cat.label}</span>
-                  <span className="vd-cat-tab__count">
-                    {categoryCounts[cat.id]}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* Header & Controls */}
-        <div className="vd-catalog__head">
-          <div className="vd-catalog__meta">
-            <h3 className="vd-catalog__title">
-              {isFiltering
-                ? selectedBrand !== "all"
-                  ? `${selectedBrand} Range`
-                  : "Search Results"
-                : currentCategoryMeta.label}
-            </h3>
-            <p className="vd-catalog__tagline">
-              {isFiltering
-                ? "Select products to add to your B2B quote list or enquire directly on WhatsApp."
-                : currentCategoryMeta.tagline}
-            </p>
-          </div>
-
-          <div className="vd-slider__controls">
-            <span className="vd-catalog__count">
-              {filteredProducts.length}{" "}
-              {filteredProducts.length === 1 ? "product" : "products"}
-            </span>
-            <div className="vd-slider__btns">
-              {!isFiltering && (
-                <button
-                  type="button"
-                  className="vd-slider__btn vd-slider__btn--pause"
-                  onClick={() => setUserPaused((p) => !p)}
-                  aria-label={
-                    userPaused ? "Resume auto-slide" : "Pause auto-slide"
-                  }
-                  title={userPaused ? "Resume auto-slide" : "Pause auto-slide"}
-                >
-                  {userPaused ? <Play size={16} /> : <Pause size={16} />}
-                </button>
-              )}
-              <button
-                type="button"
-                className="vd-slider__btn"
-                onClick={goPrev}
-                aria-label="Previous"
-              >
-                <ChevronLeft size={20} />
-              </button>
-              <button
-                type="button"
-                className="vd-slider__btn"
-                onClick={goNext}
-                aria-label="Next"
-              >
-                <ChevronRight size={20} />
-              </button>
-            </div>
-          </div>
         </div>
 
         {/* Slider or Empty State */}
@@ -652,24 +632,21 @@ export default function Product() {
           </div>
         )}
 
-        {/* High-Conversion B2B Wholesale CTA Banner */}
+        {/* Slim 1-Row B2B Wholesale CTA Bar */}
         <div className="vd-b2b-cta">
           <div className="vd-b2b-cta__copy">
-            <span className="vd-b2b-cta__eyebrow">
-              B2B WHOLESALE &amp; BULK SUPPLY
-            </span>
             <h3 className="vd-b2b-cta__title">
-              Stock Your Pharmacy, Clinic, or Wellness Store
+              Wholesale &amp; Bulk Supply
             </h3>
             <div className="vd-b2b-cta__trust">
               <span>
-                <ShieldCheck size={16} /> 100% Authentic Authorised Stock
+                <ShieldCheck size={15} /> Authorised Stock
               </span>
               <span>
-                <ShieldCheck size={16} /> Competitive B2B Margins
+                <ShieldCheck size={15} /> GST Billing
               </span>
               <span>
-                <ShieldCheck size={16} /> GST Billing &amp; Fast Dispatch
+                <ShieldCheck size={15} /> Panvel Dispatch
               </span>
             </div>
           </div>
@@ -681,11 +658,11 @@ export default function Product() {
               rel="noopener noreferrer"
               className="btn btn-coral"
             >
-              <MessageCircle size={18} />
-              Request Wholesale Price List
+              <MessageCircle size={17} />
+              Wholesale Price List
             </a>
             <a href={PHONE_TEL} className="btn btn-ghost-light">
-              <Phone size={18} />
+              <Phone size={17} />
               Call Sales Desk
             </a>
           </div>
